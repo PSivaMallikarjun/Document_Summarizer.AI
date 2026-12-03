@@ -33,13 +33,16 @@ st.markdown(
     """
     <div class="hero">
       <h1>Document Summarizer</h1>
-      <p>Turn lengthy documents into clear, concise takeaways — privately and for free.</p>
+      <p>Turn lengthy documents into clear, concise takeaways — free, with no paid AI API.</p>
     </div>
     """,
     unsafe_allow_html=True,
 )
 
-st.caption("Files are processed locally in this app session and are not sent to an AI service.")
+st.caption(
+    "Uploaded files are processed by this app's server for your session; "
+    "the app does not send them to an AI service or save them."
+)
 
 with st.sidebar:
     st.header("Summary settings")

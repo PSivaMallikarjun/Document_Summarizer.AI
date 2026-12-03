@@ -28,8 +28,20 @@ extractive summary. No paid API, account, or downloaded language model is requir
 
 The app opens in your browser. Upload a PDF, DOCX, or TXT file up to 25 MB,
 adjust the summary length, and download the result as a text file. Files are
-processed in the app session and are not uploaded to an external AI service.
-Scanned/image-only PDFs require OCR and are not supported.
+processed by the app server for the session; the app does not send them to an
+external AI service or save them. Scanned/image-only PDFs require OCR and are
+not supported.
+
+## Deploy to Streamlit Community Cloud
+
+1. Sign in at [share.streamlit.io](https://share.streamlit.io/) with GitHub.
+2. Select **Create app**, then choose the `PSivaMallikarjun/Document_Summarizer.AI`
+   repository, the `main` branch, and `app.py` as the entry point.
+3. Select **Deploy**. Community Cloud installs dependencies from
+   `requirements.txt`.
+
+The deployed app is public. Uploaded files are processed by the hosted app
+server, not on the visitor's device; do not upload sensitive documents.
 
 ## Run tests
 
